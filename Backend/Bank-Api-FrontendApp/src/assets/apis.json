@@ -1,0 +1,93 @@
+[
+  {
+    "controller": "AccountController.java",
+    "method": "getAllAccountsForUser",
+    "http": "GET",
+    "path": "/api/accounts",
+    "params": [
+      {
+        "name": "param",
+        "kind": "query",
+        "type": "(\"customerId\""
+      }
+    ]
+  },
+  {
+    "controller": "AuthController.java",
+    "method": "login",
+    "http": "POST",
+    "path": "/api/auth/login",
+    "params": [
+      {
+        "name": "loginRequest",
+        "kind": "body",
+        "type": "LoginRequest"
+      }
+    ]
+  },
+  {
+    "controller": "AuthController.java",
+    "method": "login",
+    "http": "POST",
+    "path": "/api/auth/login",
+    "params": [
+      {
+        "name": "loginRequest",
+        "kind": "body",
+        "type": "LoginRequest"
+      }
+    ]
+  },
+  {
+    "controller": "TransactionController.java",
+    "method": "initiateTransaction",
+    "http": "POST",
+    "path": "/api/transfers",
+    "params": [
+      {
+        "name": "request",
+        "kind": "body",
+        "type": "CreateTransactionRequest"
+      }
+    ]
+  },
+  {
+    "controller": "TransactionController.java",
+    "method": "getTransactionsForAccount",
+    "http": "GET",
+    "path": "/api/transfers",
+    "params": [
+      {
+        "name": "accountId",
+        "kind": "query",
+        "type": "Long"
+      }
+    ]
+  },
+  {
+    "controller": "UserController.java",
+    "method": "register",
+    "http": "POST",
+    "path": "/api/users/register",
+    "params": [
+      {
+        "name": "request",
+        "kind": "body",
+        "type": "UserRegistrationRequest"
+      }
+    ]
+  },
+  {
+    "controller": "UserController.java",
+    "method": "login",
+    "http": "POST",
+    "path": "/api/users/login",
+    "params": [
+      {
+        "name": "request",
+        "kind": "body",
+        "type": "LoginRequest"
+      }
+    ]
+  }
+]
